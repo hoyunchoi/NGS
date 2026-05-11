@@ -1,0 +1,17 @@
+adjoint: 0
+batch_size: 1
+dataset: heat
+dropout: 0.0
+epochs: 405
+hidden_dim: 1024
+lr: 1.0e-05
+lr_max: 0.001
+lr_max_mult: 0.5
+method: euler
+missing: 0.0
+noise: 0.0
+period: 50
+period_mult: 1.5
+seed: 42
+warmup: 20
+weight_decay: 0.01

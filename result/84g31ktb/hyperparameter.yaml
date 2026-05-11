@@ -1,0 +1,13 @@
+batch_size: 16
+dataset: kuramoto
+depth: 2
+emb_dim: 32
+epochs: 1540
+lr: 1.0e-05
+lr_max: 0.002
+lr_max_mult: 0.5
+period: 200
+period_mult: 1.0
+threshold: 6.0
+warmup: 20
+weight_decay: 0.01

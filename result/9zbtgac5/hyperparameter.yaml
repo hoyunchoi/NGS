@@ -1,0 +1,15 @@
+batch_size: 16
+dataset: heat
+depth: 2
+emb_dim: 8
+epochs: 1540
+lr: 1.0e-05
+lr_max: 0.001
+lr_max_mult: 0.5
+missing: 0.1
+noise: 0.001
+period: 200
+period_mult: 1.0
+seed: 42
+warmup: 20
+weight_decay: 0.01

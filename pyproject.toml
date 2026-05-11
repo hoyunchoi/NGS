@@ -1,0 +1,42 @@
+[project]
+name = "ngs"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "gymnasium>=1.2.3",
+    "h5py>=3.15.1",
+    "ipykernel>=7.1.0",
+    "ipywidgets>=8.1.8",
+    "jaxtyping>=0.3.5",
+    "jupyterlab>=4.5.2",
+    "matplotlib>=3.10.8",
+    "networkx>=3.6.1",
+    "numba>=0.63.1",
+    "numpy>=2.3.5",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.0",
+    "tables>=3.10.2",
+    "tensorboard>=2.20.0",
+    "torch==2.8.0",
+    "torch-geometric>=2.7.0",
+    "torch-scatter>=2.1.2",
+    "torchdiffeq>=0.2.5",
+    "tqdm>=4.67.1",
+]
+
+[tool.isort]
+profile = "black"
+src_paths = ["public", "."]
+line_length = 88
+
+[tool.uv]
+find-links = ["https://data.pyg.org/whl/torch-2.8.0+cu129.html"]
+
+[[tool.uv.index]]
+name = "pytorch-cu129"
+url = "https://download.pytorch.org/whl/cu129"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu129" }
